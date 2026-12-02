@@ -36,3 +36,8 @@ python brief.py AI --days 7 --min-points 50
 Python, HTTP APIs, JSON, argparse, Prompt Engineering, System Design, AI Research Workflows
 
 Built by a 16-year-old AI builder in Nanded, India.
+
+### 📊 Data Pipeline & Looker Dashboard
+**`02-automation/fetch_weather.py` + `02-automation/export_to_looker.py`**
+An end-to-end data pipeline. Fetches live weather data via Open-Meteo API, stores it in SQLite, exports to CSV, and feeds a live Google Looker Studio dashboard.
+*(See `looker_dashboard.png` for the final UI!)*
