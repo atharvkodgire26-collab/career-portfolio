@@ -9,3 +9,12 @@ __pycache__/
 *.pyc
 venv/
 .env.local
+# Ignore local databases
+*.db
+*.sqlite
+
+# Ignore the broken batch file
+daily_fetch.bat
+
+# Ignore local JSON state files
+*.json
