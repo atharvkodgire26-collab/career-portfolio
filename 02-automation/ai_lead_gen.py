@@ -5,7 +5,7 @@ import json
 import time
 
 # --- CONFIGURATION ---
-API_KEY = "YOUR_API_KEY_HERE" 
+API_KEY = "YOUR_API_KEY_HERE"
 API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent?key={API_KEY}"
 
 def ask_ai(business_name, industry, pain_point):
@@ -34,7 +34,7 @@ def ask_ai(business_name, industry, pain_point):
 if __name__ == "__main__":
     print("🚀 Starting AI Lead Generator...\n")
     
-    with open('leads.csv', mode='r', encoding='utf-8') as file:
+    with open('scraped_leads.csv', mode='r', encoding='utf-8') as file:
         reader = csv.DictReader(file)
         for row in reader:
             print(f"🎯 Generating hook for: {row['business_name']}")
